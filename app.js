@@ -117,6 +117,7 @@
         byId("val-exp").innerHTML = data.expData;
         byId("lbl-skills").textContent = data.skills;
         byId("lbl-projs").textContent = data.projs;
+        byId("lbl-projs-link").textContent = data.projsLink;
         byId("lbl-edu").textContent = data.edu;
         byId("val-edu").innerHTML = data.eduData;
         byId("lbl-langs").textContent = data.langs;
