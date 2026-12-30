@@ -18,6 +18,7 @@ window.CV_TRANSLATIONS = Object.freeze({
             {cat: "Otros", val: "Scripting, IA generativa aplicada al desarrollo, UI/UX, SEO, GEO, Scrum, Scrumban, ética laboral y profesional."}
         ],
         projs: "PROYECTOS DESTACADOS",
+        projsLink: "Ver proyectos",
         projsData: [
             {t: "RiskSchool Cloud | Proyecto Capstone académico · Full Stack y Cloud", d: "Plataforma de gestión de riesgos escolares con Flutter, Node.js, APIs REST, Prisma y PostgreSQL 17 en Google Cloud Run y Cloud Storage, con Firebase para los fronts web móvil y ejecutivo, RBAC, integración de correo y despliegue continuo enlazado con GitHub hacia GCP. Diseñada para trazabilidad, auditoría e indicadores KPI/KRI. Calificación: 7,0/7,0."},
             {t: "Asistente IA Web | Prototipo MVP voluntario · 1 mes", d: "Prototipo MVP básico desarrollado voluntariamente y por experiencia como punto de partida para guiar usuarios en un sitio web y generar formularios con IA generativa."}
@@ -53,6 +54,7 @@ window.CV_TRANSLATIONS = Object.freeze({
             {cat: "Other", val: "Scripting, generative AI-assisted development, UI/UX, SEO, GEO, Scrum, Scrumban, professional and work ethics."}
         ],
         projs: "SELECTED PROJECTS",
+        projsLink: "View projects",
         projsData: [
             {t: "RiskSchool Cloud | Academic Capstone Project · Full Stack and Cloud", d: "Built a school risk management platform with Flutter, Node.js, REST APIs, Prisma, and PostgreSQL 17 on Google Cloud Run and Cloud Storage, using Firebase for the mobile and executive web frontends, RBAC, email integration, and automated GitHub-to-GCP deployment. Designed for traceability, auditability, and KPI/KRI indicators. Project grade: 7.0/7.0 (Chilean scale)."},
             {t: "Web AI Assistant | Volunteer MVP Prototype · 1 month", d: "Built voluntarily for experience a basic MVP prototype as a starting point to guide website navigation and generate forms with generative AI-assisted development."}
@@ -88,6 +90,7 @@ window.CV_TRANSLATIONS = Object.freeze({
             {cat: "Autres", val: "Scripting, IA générative appliquée au développement, UI/UX, SEO, GEO, Scrum, Scrumban, éthique professionnelle."}
         ],
         projs: "PROJETS SÉLECTIONNÉS",
+        projsLink: "Voir projets",
         projsData: [
             {t: "RiskSchool Cloud | Projet Capstone académique · Full Stack et Cloud", d: "Plateforme de gestion des risques scolaires avec Flutter, Node.js, API REST, Prisma et PostgreSQL 17 sur Google Cloud Run et Cloud Storage, Firebase pour les frontends mobile et exécutif, RBAC, e-mail et déploiement continu GitHub vers GCP. Note : 7,0/7,0."},
             {t: "Assistant IA Web | Prototype MVP bénévole · 1 mois", d: "Prototype MVP de base réalisé bénévolement pour acquérir de l'expérience, guidant la navigation d'un site web et la génération de formulaires par IA générative."}
@@ -123,6 +126,7 @@ window.CV_TRANSLATIONS = Object.freeze({
             {cat: "Sonstiges", val: "Scripting, generative KI in der Entwicklung, UI/UX, SEO, GEO, Scrum, Scrumban, Arbeitsethik."}
         ],
         projs: "AUSGEWÄHLTE PROJEKTE",
+        projsLink: "Projekte ansehen",
         projsData: [
             {t: "RiskSchool Cloud | Akademisches Capstone-Projekt · Full Stack & Cloud", d: "Schulrisikomanagement-Plattform mit Flutter, Node.js, REST-APIs, Prisma und PostgreSQL 17 auf Google Cloud Run und Cloud Storage, Firebase für mobile und Web-Frontends, RBAC, E-Mail-Integration und GitHub-zu-GCP-Deployment. Note: 7,0/7,0."},
             {t: "Web-KI-Assistent | Freiwilliges MVP · 1 Monat", d: "Freiwillig entwickelter MVP-Prototyp als Ausgangspunkt zur Navigation auf Websites und Formularerstellung mit generativer KI."}
@@ -158,6 +162,7 @@ window.CV_TRANSLATIONS = Object.freeze({
             {cat: "Altro", val: "Scripting, IA generativa applicata allo sviluppo, UI/UX, SEO, GEO, Scrum, Scrumban, etica professionale."}
         ],
         projs: "PROGETTI SELEZIONATI",
+        projsLink: "Vedi progetti",
         projsData: [
             {t: "RiskSchool Cloud | Progetto Capstone · Full Stack e Cloud", d: "Piattaforma di gestione dei rischi scolastici con Flutter, Node.js, API REST, Prisma e PostgreSQL 17 su Google Cloud Run e Cloud Storage, Firebase, RBAC, integrazione email e deploy continuo da GitHub a GCP. Voto: 7,0/7,0."},
             {t: "Assistente IA Web | Prototipo MVP volontario · 1 mese", d: "Prototipo MVP sviluppato volontariamente per esperienza per guidare gli utenti sul web e generare moduli con IA generativa."}
@@ -193,6 +198,7 @@ window.CV_TRANSLATIONS = Object.freeze({
             {cat: "其他", val: "脚本编写、生成式 AI 辅助开发、UI/UX、SEO、GEO、Scrum、Scrumban、职业道德。"}
         ],
         projs: "精选项目",
+        projsLink: "查看项目",
         projsData: [
             {t: "RiskSchool Cloud | 学术毕业项目 · 全栈与云", d: "使用 Flutter、Node.js、REST API、Prisma 与 PostgreSQL 17（部署于 Google Cloud Run/Storage）及 Firebase 打造的校园风险管理平台，集成 RBAC、邮件及 GitHub 到 GCP 持续部署。成绩：7.0/7.0。"},
             {t: "Web AI 助手 | 志愿 MVP 原型 · 1个月", d: "为积累经验志愿开发的入门级 MVP 原型，用于网站导航引导与生成式 AI 表单生成。"}
@@ -228,6 +234,7 @@ window.CV_TRANSLATIONS = Object.freeze({
             {cat: "その他", val: "スクリプティング、生成AI活用開発、UI/UX、SEO、GEO、Scrum、Scrumban、職業倫理。"}
         ],
         projs: "主なプロジェクト",
+        projsLink: "プロジェクトを見る",
         projsData: [
             {t: "RiskSchool Cloud | キャップストーン · フルスタック & Cloud", d: "Flutter、Node.js、REST API、Prisma、PostgreSQL 17（Cloud Run / Cloud Storage）、Firebase、RBAC、メール連携、GitHub-to-GCP自動デプロイで構築した学校リスク管理プラットフォーム。評価：7.0/7.0。"},
             {t: "Web AI アシスタント | ボランティアMVP · 1か月", d: "経験向上のため自主開発したMVPプロトタイプ。Webサイトの案内と生成AIによるフォーム作成を支援。"}
@@ -263,6 +270,7 @@ window.CV_TRANSLATIONS = Object.freeze({
             {cat: "기타", val: "스크립팅, 생성형 AI 기반 개발, UI/UX, SEO, GEO, Scrum, Scrumban, 직업 윤리."}
         ],
         projs: "주요 프로젝트",
+        projsLink: "프로젝트 보기",
         projsData: [
             {t: "RiskSchool Cloud | 캡스톤 프로젝트 · 풀스택 & 클라우드", d: "Flutter, Node.js, REST API, Prisma, PostgreSQL 17(Google Cloud Run/Storage), Firebase, RBAC, 이메일 연동, GitHub-to-GCP 지속 배포로 구현한 학교 위험 관리 플랫폼. 평점: 7.0/7.0."},
             {t: "웹 AI 어시스턴트 | 자원 MVP 프로토타입 · 1개월", d: "경험을 위해 자발적으로 개발한 기초 MVP 프로토타입으로 웹사이트 안내 및 생성형 AI 폼 생성을 지원."}
@@ -298,6 +306,7 @@ window.CV_TRANSLATIONS = Object.freeze({
             {cat: "अन्य", val: "स्क्रिप्टिंग, जनरेटिव AI आधारित विकास, UI/UX, SEO, GEO, Scrum, Scrumban, पेशेवर नैतिकता।"}
         ],
         projs: "चयनित परियोजनाएँ",
+        projsLink: "प्रोजेक्ट देखें",
         projsData: [
             {t: "RiskSchool Cloud | अकादमिक कैपस्टोन प्रोजेक्ट · फुल स्टैक और क्लाउड", d: "Flutter, Node.js, REST APIs, Prisma, PostgreSQL 17 (Google Cloud Run व Cloud Storage), Firebase, RBAC, ईमेल एकीकरण और GitHub-to-GCP परिनियोजन के साथ स्कूल जोखिम प्रबंधन प्लेटफॉर्म। ग्रेड: 7.0/7.0।"},
             {t: "वेब AI सहायक | स्वैच्छिक MVP प्रोटोटाइप · 1 महीना", d: "अनुभव हेतु स्वेच्छा से निर्मित बुनियादी MVP प्रोटोटाइप, जो वेबसाइट नेविगेशन और जनरेटिव AI से फॉर्म निर्माण में सहायता करता है।"}
