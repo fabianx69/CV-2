@@ -109,6 +109,8 @@
         document.title = `Fabián Urrutia | ${data.title}`;
 
         byId("title-tag").textContent = data.title;
+        byId("lbl-portfolio-link").textContent = data.portfolioLink;
+        byId("lbl-download-cv").textContent = data.downloadCv;
         byId("lbl-profile").textContent = data.profile;
         byId("val-profile").textContent = data.profileDesc;
         byId("lbl-exp").textContent = data.exp;
@@ -120,6 +122,15 @@
         byId("lbl-langs").textContent = data.langs;
         byId("lbl-certs").textContent = data.certs;
         byId("lbl-certs-link").textContent = data.certsLink;
+
+        const downloadBtn = byId("download-cv-btn");
+        if (language === "es") {
+            downloadBtn.href = "CV%202027%20Oficial.pdf";
+            downloadBtn.setAttribute("download", "CV 2027 Oficial.pdf");
+        } else {
+            downloadBtn.href = "CV%202027%20ENG%20OFICIAL.pdf";
+            downloadBtn.setAttribute("download", "CV 2027 ENG OFICIAL.pdf");
+        }
 
         renderSkills(data.skillsData);
         renderProjects(data.projsData);
